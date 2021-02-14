@@ -1,0 +1,1 @@
+The game is set in an alternate ancient world, filled with cultures, religions, and history different from our own. The player is in control of a single state, which can interact with other AI-controlled states through warfare, trade, and diplomacy.
